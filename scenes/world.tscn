@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cico8cxv5tnhw"]
+
+[ext_resource type="Script" uid="uid://b4uwlkqluhrhw" path="res://scripts/world.gd" id="1_nnsk1"]
+[ext_resource type="Script" uid="uid://c6lx8br61c2vj" path="res://scripts/terrain_generator.gd" id="2_rwgxs"]
+
+[node name="World" type="Node2D" unique_id=1651694181]
+script = ExtResource("1_nnsk1")
+
+[node name="Ground" type="TileMapLayer" parent="." unique_id=1995199903]
+script = ExtResource("2_rwgxs")
+
+[node name="Resources" type="TileMapLayer" parent="." unique_id=1008396808]
+
+[node name="Buildings" type="TileMapLayer" parent="." unique_id=1287128613]
+
+[node name="Roads" type="TileMapLayer" parent="." unique_id=2084477935]
+
+[node name="Fog" type="TileMapLayer" parent="." unique_id=555901014]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1852963749]
+visible = false
