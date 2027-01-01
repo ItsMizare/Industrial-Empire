@@ -1,30 +1,28 @@
-extends Node2D
+class_name Ground extends TileMapLayer
 
-@export var zoom_speed := 1.15
-@export var min_zoom := 0.1
-@export var max_zoom := 2.5
+func read():
+	pass
 
-const TILE_SIZE := 64
+func write():
+	pass
+
+
+@export var TILE_SIZE := 64
 
 const FOG_DISTANCE := 2.0
 
 const FOG_COLOR := Color("#303942")
 
-@onready var camera: Camera2D = $Camera2D
-@onready var ground: TileMapLayer = $Ground
 
-var dragging := false
 var map_width: int
 var map_height: int
 
 
 func _ready() -> void:
-	camera.enabled = true
 
 	map_width = int(ground.get("map_width"))
 	map_height = int(ground.get("map_height"))
 
-	camera.zoom = Vector2.ONE
 
 	camera.position = Vector2(
 		map_width * TILE_SIZE / 2.0,
